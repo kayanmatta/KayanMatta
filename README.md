@@ -34,7 +34,11 @@
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=kayanmatta&theme=dracula" />
+  <img height="180em" src="https://streak-stats.demolab.com?user=kayanmatta&theme=dracula"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kayanmatta&theme=dracula"/>
 </p>
 
 ---
