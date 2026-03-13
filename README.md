@@ -6,10 +6,9 @@
 
 ## 🚀 Sobre Mim
 
-- 🔭 Atualmente trabalhando em projetos acadêmicos na **FATEC-SJC**, como a IDE *BotEcho* e a plataforma *EasyScrum*, além de desenvolver meu **portfólio pessoal**.
-- 🌱 Aprendendo e evoluindo em **Python**, **React**, **Tailwind CSS** e desenvolvimento full-stack.
-- 💬 Pode me perguntar sobre **Java**, **Python**, **metodologias ágeis (Scrum)** e **suporte técnico** (Windows, redes, impressoras térmicas e resolução de bugs).
-- 📫 Contato direto: **Kayandossantos123@gmail.com**
+- 🔭 Atualmente trabalhando na Morelli Engenharia com projetos pensando em automatização de tarefas e desenvolvimento de softwares, visando melhorar a eficiência e produtividade da empresa.
+- 🌱 Aprendendo e evoluindo em **Python**, **React**, **Tailwind CSS**, **Typescript** e desenvolvimento full-stack.
+- 📫 Contato direto: **Kayan.devweb@gmail.com**
 
 ---
 
